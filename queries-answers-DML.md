@@ -25,7 +25,7 @@ SELECT * FROM sale WHERE saleDate >= "2018-01-01" AND saleDate <= "2018-12-31" O
 SELECT * FROM sale WHERE YEAR(saleDate) = 2018 ORDER BY saleDate;
 ```
 
-## Combine a `FUNCTION` and logical operators with `ORDER` to combine different functionality of `SELECT`
+## Combine a `FUNCTION` and logical operators with `ORDER` to combine different functionalities of `SELECT`
 ```SQL
 SELECT * FROM sale WHERE YEAR(saleDate) = 2018 AND price > 100000 ORDER BY saleDate;
 ```
@@ -108,7 +108,7 @@ GROUP BY CONCAT(salesPerson.name, " ", salesPerson.surname);
 ```
 
 ## Why do the following queries give different results?
-###`LEFT JOIN`
+### `LEFT JOIN`
 ```SQL
 SELECT * FROM
   sale
@@ -117,7 +117,7 @@ LEFT JOIN
 ON sale.customer = salesPersonCustomerContact.customer AND sale.saleDate = salesPersonCustomerContact.interactionDate;
 ```
 
-###`RIGHT JOIN`
+### `RIGHT JOIN`
 ```SQL
 SELECT * FROM
   sale
