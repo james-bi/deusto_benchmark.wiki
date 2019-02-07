@@ -51,7 +51,7 @@ CREATE TABLE sale(id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY, car INT UNSIGNED, 
 ```
 
 ## Create Table `salesPersonCustomerContact`
-Note many to many relationships with `salesPerson` and `customer`
+Note many to many relationships with `salesPerson` and `customer`  
 Note concatenated `PRIMARY KEY`
 ```sql
 DROP TABLE IF EXISTS salesPersonCustomerContact;
