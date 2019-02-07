@@ -126,7 +126,7 @@ RIGHT JOIN
 ON sale.customer = salesPersonCustomerContact.customer AND sale.saleDate = salesPersonCustomerContact.interactionDate;
 ```
 
-## `Join` accross tables without formally defined relationships
+## `Join` across tables without formally defined relationships
 Note the structure of the `on` clause allows visibility on which contacts resulted in sales
 ```SQL
 SELECT salesPersonCustomerContact.salesPerson, COUNT(*) AS contacts, COUNT(sale.id) AS sales FROM
