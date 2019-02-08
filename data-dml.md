@@ -167,7 +167,7 @@ ALTER TABLE customer CHANGE email email VARCHAR(64);
 ## Load `salesPersonCustomerContact`
 Note tables with dependent keys are loaded last or they will generate `FOREIGN KEY VIOLATION` errors
 ```sql
-INSERT INTO salesPsersonCustomerContact(salesPerson, customer, interactionDate) VALUES
+INSERT INTO salesPersonCustomerContact(salesPerson, customer, interactionDate) VALUES
 (3, 21, "2018-01-04"),
 (2, 84, "2018-01-05"),
 (1, 64, "2018-01-05"),
