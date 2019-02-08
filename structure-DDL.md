@@ -56,5 +56,5 @@ Note concatenated `PRIMARY KEY`
 ```sql
 DROP TABLE IF EXISTS salesPersonCustomerContact;
 
-CREATE TABLE salesPersonCustomerContact(salesPerson INT UNSIGNED, customer INT UNSIGNED, interactionTime DATETIME, interactionDesc TEXT, PRIMARY KEY(salesPerson, customer, interactionTime), FOREIGN KEY (customer) REFERENCES customer(id), FOREIGN KEY (salesPerson) REFERENCES salesPerson(id));
+CREATE TABLE salesPersonCustomerContact(salesPerson INT UNSIGNED, customer INT UNSIGNED, interactionDate DATE, interactionDesc TEXT, PRIMARY KEY(salesPerson, customer, interactionDate), FOREIGN KEY (customer) REFERENCES customer(id), FOREIGN KEY (salesPerson) REFERENCES salesPerson(id));
 ```
