@@ -158,6 +158,12 @@ INSERT INTO customer(name, surname, email, phone) VALUES
 ("Eugene", "100", "eugene.100@mail.com", 683965091);
 ```
 
+Fix for email column:
+```sql
+ALTER TABLE customer CHANGE email email VARCHAR(64);
+```
+
+
 ## Load `salesPersonCustomerContact`
 Note tables with dependent keys are loaded last or they will generate `FOREIGN KEY VIOLATION` errors
 ```sql
