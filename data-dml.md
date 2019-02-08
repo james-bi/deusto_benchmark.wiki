@@ -53,9 +53,9 @@ INSERT INTO salesPerson(name, surname, comission) VALUES
 ("Alicia", "Lopez", 0.2);
 ```
 
-## Load `customers`
+## Load `customer`
 ```sql
-INSERT INTO customers VALUES
+INSERT INTO customer(name, surname, email, phone) VALUES
 ("Sofia", "Garcia", "sofia.garcia@mail.com", 666556529),
 ("Isabella", "Fernandez", "isabella.fernandez@mail.com", 696963703),
 ("Camila", "Lopez", "camila.lopez@mail.com", 685668371),
