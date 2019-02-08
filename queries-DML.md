@@ -143,7 +143,7 @@ GROUP BY salesPersonCustomerContact.salesPerson;
 
 ## Expand the aggregations to reveal performance by sales person
 ```SQL
-SELECT salesPersonCustomerContact.salesPerson, COUNT(*) AS contacts, COUNT(sale.id) AS sales, COUNT(sale.id) / COUNT(*) AS closingRation, SUM(sale.price) AS revenue FROM
+SELECT salesPersonCustomerContact.salesPerson, COUNT(*) AS contacts, COUNT(sale.id) AS sales, COUNT(sale.id) / COUNT(*) AS closingRatio, SUM(sale.price) AS revenue FROM
   salesPersonCustomerContact
 LEFT JOIN
   sale
@@ -155,7 +155,7 @@ ORDER BY revenue DESC;
 ## Get a fuller picture including comissions, not just success rate
 Now the data has been changed to information, make a decision - who do you fire?
 ```SQL
-SELECT salesPersonCustomerContact.salesPerson, salesPerson.name, salesPerson.surName, COUNT(*) AS contacts, COUNT(sale.id) AS sales, COUNT(sale.id) / COUNT(*) AS closingRation, SUM(sale.price) AS revenue, SUM(sale.price * salesPerson.comission) AS comission FROM
+SELECT salesPersonCustomerContact.salesPerson, salesPerson.name, salesPerson.surName, COUNT(*) AS contacts, COUNT(sale.id) AS sales, COUNT(sale.id) / COUNT(*) AS closingRatio, SUM(sale.price) AS revenue, SUM(sale.price * salesPerson.comission) AS comission FROM
   salesPersonCustomerContact
 LEFT JOIN
   sale
