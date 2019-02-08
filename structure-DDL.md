@@ -47,7 +47,7 @@ Note key dependencies
 ```sql
 DROP TABLE IF EXISTS sale;
 
-CREATE TABLE sale(id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY, car INT UNSIGNED, customer INT UNSIGNED, salesPerson INT UNSIGNED, price DECIMAL(8,2), currency CHAR(3), servicePack ENUM('ninguno', 'basico', 'completo'), FOREIGN KEY (car) REFERENCES cars(id), FOREIGN KEY (customer) REFERENCES customer(id), FOREIGN KEY (salesPerson) REFERENCES salesPerson(id), FOREIGN KEY (servicePack) REFERENCES servicePack(servicePack));
+CREATE TABLE sale(id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY, car INT UNSIGNED, customer INT UNSIGNED, salesPerson INT UNSIGNED, saleDate DATE, price DECIMAL(8,2), currency CHAR(3), servicePack ENUM('ninguno', 'basico', 'completo'), FOREIGN KEY (car) REFERENCES cars(id), FOREIGN KEY (customer) REFERENCES customer(id), FOREIGN KEY (salesPerson) REFERENCES salesPerson(id), FOREIGN KEY (servicePack) REFERENCES servicePack(servicePack));
 ```
 
 ## Create Table `salesPersonCustomerContact`
