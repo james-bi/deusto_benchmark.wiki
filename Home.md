@@ -3,3 +3,4 @@
 ## [Structure (DDL)](structure-DDL)
 ## [Data (DML)](data-dml)
 ## [Queries (DML)](queries-DML)
+[reset data](reset-data)
