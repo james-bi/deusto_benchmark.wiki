@@ -153,7 +153,7 @@ ORDER BY revenue DESC;
 ```
 
 ## Get a fuller picture including comissions, not just success rate
-Now the data has been changed to information, make a decision - who do you fire?
+Now the data has been changed to information, make a decision - who is the lowest performer?
 ```SQL
 SELECT salesPersonCustomerContact.salesPerson, salesPerson.name, salesPerson.surName, COUNT(*) AS contacts, COUNT(sale.id) AS sales, COUNT(sale.id) / COUNT(*) AS closingRatio, SUM(sale.price) AS revenue, SUM(sale.price * salesPerson.comission) AS comission FROM
   salesPersonCustomerContact
